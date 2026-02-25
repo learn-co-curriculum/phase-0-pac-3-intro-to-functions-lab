@@ -2,22 +2,22 @@
 
 function shout(string) {
     return string.toUpperCase();
-    //todo
+    
 }
 
 function whisper(string) {
     return string.toLowerCase();
-    //todo
+    
 }
 
 function logShout(string) {
     console.log(string.toUpperCase());
-    //todo
+    
 }
 
 function logWhisper(string) {
     console.log(string.toLowerCase());
-    //todo
+    
 }
 
 function sayHiToHeadphonedRoommate(string) {
